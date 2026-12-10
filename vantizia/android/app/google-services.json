@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530093631838",
+    "project_id": "rayeh-driver",
+    "storage_bucket": "rayeh-driver.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530093631838:android:9e5736aee2d80839ce47cf",
+        "android_client_info": {
+          "package_name": "com.sharqtech.vantzia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3lXYiKyfQeipLGhWvxFuKAQD8cai42hE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

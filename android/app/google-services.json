@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899174418641",
+    "project_id": "vantzia-5b571",
+    "storage_bucket": "vantzia-5b571.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899174418641:android:1a61747fe7357f237cddf0",
+        "android_client_info": {
+          "package_name": "com.sharqtech.vantzia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSu6u8c13ovosJ4wbBc3sLtq_KHlXA6Qw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

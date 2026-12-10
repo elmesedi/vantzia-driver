@@ -1,0 +1,10 @@
+key.properties
+*.jks
+*.keystore
+*.p8
+local.properties
+hs_err_pid*.log
+replay_pid*.log
+build/
+.dart_tool/
+.gradle/
