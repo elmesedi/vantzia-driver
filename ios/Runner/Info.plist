@@ -51,5 +51,7 @@
 	</array>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>نحتاج موقعك لعرض رحلاتك القريبة وتتبع مسار الرحلة أثناء العمل.</string>
 </dict>
 </plist>
